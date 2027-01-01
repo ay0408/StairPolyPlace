@@ -10,7 +10,7 @@ The results in the "Example" folder experimentally confirm that situations exist
 
 ・Providing some "optimality" for the $\beta > 0$ case. At this point, the PolyPlace mechanism still achieves a smaller noise amount when $\beta$ is large. (That is, the StairPolyPlace and PolyPlace mechanisms have complementary advantages.) Therefore, we should continue to explore mechanisms that can reduce noise more effectively than these mechanisms when $\beta > 0$.
 
-・Developing refined and improved smooth indistinguishable distributions, which include the PolyPlace distribution as well, while referring to the privacy guarantee provided in this study. Specifically, the distribution's gradient should be adjusted depending on $z$.
+・Developing a family of refined and improved smooth indistinguishable distributions, which includes the PolyPlace distribution as well, while referring to the privacy guarantee provided in this study. Specifically, the distribution's gradient should be adjusted depending on $z$.
 
 **・Gaining a more detailed understanding of the relationships among differentially private mechanisms.**
 
